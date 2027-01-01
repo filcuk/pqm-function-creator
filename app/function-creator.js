@@ -9,7 +9,7 @@ import { initCodeBlock } from "./components/code-block.js";
 import { initExpandableSurfaces } from "./components/expandable-surface.js";
 import { initPopover } from "./components/popover.js";
 import { showBanner, hideBanner } from "./components/banner.js";
-import { mountIcon } from "./utils/icons.js";
+import { initIcons } from "./utils/icons.js";
 import { initTooltips } from "./components/tooltip.js";
 import { initPopupMenu } from "./utils/menu.js";
 import { saveDraft, loadDraftState, clearDraft } from "./function-creator-draft.js";
@@ -276,27 +276,6 @@ const exampleExpand = createExpandListController({
 });
 
 /**
- * @param {HTMLElement} container
- * @param {string} iconName
- */
-function safeMountIcon(container, iconName) {
-  try {
-    mountIcon(container, iconName, { className: container.dataset.iconClass || "" });
-  } catch {
-    /* placeholder icon — text label is enough */
-  }
-}
-
-/**
- * @param {ParentNode} scope
- */
-function initIconsIn(scope) {
-  scope.querySelectorAll("[data-icon]").forEach((element) => {
-    safeMountIcon(/** @type {HTMLElement} */ (element), element.dataset.icon || "");
-  });
-}
-
-/**
  * @param {Element | null | undefined} el
  * @returns {boolean}
  */
@@ -355,7 +334,7 @@ function renderParameters({ ensureOpenIds = [], ensureOpenFieldIds = [] } = {}) 
   paramExpand.updateToggleAllLabel(document.getElementById("toggle-all-parameters"));
 
   initTooltips(parametersList);
-  initIconsIn(parametersList);
+  initIcons(parametersList);
   bindParameterEvents();
   initParamToggles(parametersList);
   initTypeDropdowns(parametersList);
@@ -387,7 +366,7 @@ function renderExamples({ ensureOpenIds = [] } = {}) {
   exampleExpand.updateToggleAllLabel(document.getElementById("toggle-all-examples"));
 
   initTooltips(examplesList);
-  initIconsIn(examplesList);
+  initIcons(examplesList);
   initExampleCodeBlocks(examplesList);
   bindExampleEvents();
 }
@@ -1025,7 +1004,7 @@ function bindParameterEvents() {
             field.id = nextId("field");
             list.innerHTML = renderRecordField(field, 0);
             initTooltips(list);
-            initIconsIn(list);
+            initIcons(list);
             bindRecordFieldEvents(card);
             initParamToggles(list);
             initTypeDropdowns(list);
@@ -1281,5 +1260,5 @@ export function initFunctionCreator() {
   }
 
   initTooltips(root);
-  initIconsIn(root);
+  initIcons(root);
 }

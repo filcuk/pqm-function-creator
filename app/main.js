@@ -6,14 +6,7 @@ import { initFunctionCreator } from "./function-creator.js";
 
 const TOUR_HINT_STORAGE_KEY = "pqm-function-creator-tour-hint-seen";
 
-initShell({ pageNav: { showHeadingList: false } });
-
-// Shell always mounts heading copy-link buttons; strip them for this app.
-document.querySelectorAll(".heading-link-btn").forEach((btn) => btn.remove());
-document.querySelectorAll(".heading-anchor").forEach((heading) => {
-  heading.classList.remove("heading-anchor");
-  delete heading.dataset.headingLink;
-});
+initShell({ headingLinks: false, pageNav: { showHeadingList: false } });
 
 const aboutOpenBtn = document.getElementById("about-open-btn");
 
