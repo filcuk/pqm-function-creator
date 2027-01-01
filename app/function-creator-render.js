@@ -184,8 +184,8 @@ export function createRenderer({ nextId }) {
           <span class="expand-icon" data-icon="chevron-right" data-icon-class="expand-icon-svg" aria-hidden="true"></span>
           <span class="expand-label record-field-title">${escapeText(title)}</span>
         </button>
-        <button type="button" class="btn btn-with-icon remove-record-field" aria-label="Remove field">
-          <span data-icon="remove" aria-hidden="true"></span>
+        <button type="button" class="btn remove-record-field" aria-label="Remove field">
+          <span data-icon="remove" data-icon-class="btn-icon-svg" aria-hidden="true"></span>
           Remove
         </button>
       </div>
@@ -257,8 +257,8 @@ export function createRenderer({ nextId }) {
           <span class="expand-icon" data-icon="chevron-right" data-icon-class="expand-icon-svg" aria-hidden="true"></span>
           <span class="expand-label param-card-title">${escapeText(title)}</span>
         </button>
-        <button type="button" class="btn btn-with-icon remove-parameter" aria-label="Remove parameter">
-          <span data-icon="remove" aria-hidden="true"></span>
+        <button type="button" class="btn remove-parameter" aria-label="Remove parameter">
+          <span data-icon="remove" data-icon-class="btn-icon-svg" aria-hidden="true"></span>
           Remove
         </button>
       </div>
@@ -342,8 +342,8 @@ export function createRenderer({ nextId }) {
               <span class="section-title">Record fields</span>
               <div class="record-fields-toolbar-actions">
                 <button type="button" class="btn toggle-all-record-fields" disabled>Expand all</button>
-                <button type="button" class="btn btn-with-icon add-record-field">
-                  <span data-icon="add" aria-hidden="true"></span>
+                <button type="button" class="btn add-record-field">
+                  <span data-icon="add" data-icon-class="btn-icon-svg" aria-hidden="true"></span>
                   Add field
                 </button>
               </div>
@@ -374,8 +374,8 @@ export function createRenderer({ nextId }) {
           <span class="expand-icon" data-icon="chevron-right" data-icon-class="expand-icon-svg" aria-hidden="true"></span>
           <span class="expand-label param-card-title">${escapeText(title)}</span>
         </button>
-        <button type="button" class="btn btn-with-icon remove-example" aria-label="Remove example">
-          <span data-icon="remove" aria-hidden="true"></span>
+        <button type="button" class="btn remove-example" aria-label="Remove example">
+          <span data-icon="remove" data-icon-class="btn-icon-svg" aria-hidden="true"></span>
           Remove
         </button>
       </div>

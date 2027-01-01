@@ -567,18 +567,6 @@
   grid-column: 1 / -1;
 }
 
-.btn-with-icon {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-}
-
-.btn-with-icon [data-icon] {
-  width: 1rem;
-  height: 1rem;
-  display: inline-flex;
-}
-
 #function-validation-banner,
 #parameters-validation-banner {
   margin-top: 0.75rem;
