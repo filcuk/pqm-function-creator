@@ -190,6 +190,7 @@ export function createRenderer({ nextId }) {
         </button>
       </div>
       <div id="${panelId}" class="expand-panel">
+        <div class="disclosure-clip">
         <div class="record-field-body">
         <div class="field-grid record-field-grid">
           <label class="field record-field-name" for="${idPrefix}-name">
@@ -230,6 +231,7 @@ export function createRenderer({ nextId }) {
         </div>
       </div>
       </div>
+      </div>
     </div>
   `;
   }
@@ -261,6 +263,7 @@ export function createRenderer({ nextId }) {
         </button>
       </div>
       <div id="${panelId}" class="expand-panel">
+        <div class="disclosure-clip">
         <div class="param-card-body">
           <div class="field-grid param-field-grid">
             <label class="field param-field-name" for="param-${id}-name">
@@ -349,6 +352,7 @@ export function createRenderer({ nextId }) {
           </div>
         </div>
       </div>
+      </div>
     </div>
   `;
   }
@@ -376,6 +380,7 @@ export function createRenderer({ nextId }) {
         </button>
       </div>
       <div id="${panelId}" class="expand-panel">
+        <div class="disclosure-clip">
         <div class="param-card-body example-field-grid">
           <label class="field example-field-description" for="example-${id}-description">
             <span class="field-label">Description</span>
@@ -418,6 +423,7 @@ export function createRenderer({ nextId }) {
             </div>
           </div>
         </div>
+      </div>
       </div>
     </div>
   `;
