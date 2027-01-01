@@ -2,7 +2,7 @@
 
 Wrap a Power Query `let … in` block in a typed, documented M function with ease. Alternatively, import an existing function to edit.
 
-![Screenshot](res/readme/screenshot1.png)
+![Screenshot](res/screenshot1.webp)
 
 Site: [filcuk.github.io/pqm-function-creator](https://filcuk.github.io/pqm-function-creator/)
 
