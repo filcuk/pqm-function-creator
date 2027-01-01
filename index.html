@@ -53,37 +53,41 @@
           <span class="expand-label" id="import">Import existing function</span>
         </button>
         <div id="import-panel" class="expand-panel hidden" hidden>
-          <p class="field-hint">
-            You can import an existing function for further modifications.
-          </p>
-          <div class="field field-span-all">
-            <div
-              id="import-editor"
-              class="code-block code-block--full"
-              data-code-mode="edit"
-              data-code-toolbar="top"
-              data-code-toolbar-actions="paste,clear"
-              data-code-surface-actions="none"
-              data-code-editor-label="Paste documented M"
-            >
-              <div class="code-block-body">
-                <pre class="line-numbers language-powerquery"><code class="language-powerquery"></code></pre>
+          <div class="disclosure-clip">
+            <div class="import-body">
+              <p class="field-hint">
+                You can import an existing function for further modifications.
+              </p>
+              <div class="field field-span-all">
+                <div
+                  id="import-editor"
+                  class="code-block code-block--full"
+                  data-code-mode="edit"
+                  data-code-toolbar="top"
+                  data-code-toolbar-actions="paste,clear"
+                  data-code-surface-actions="none"
+                  data-code-editor-label="Paste documented M"
+                >
+                  <div class="code-block-body">
+                    <pre class="line-numbers language-powerquery"><code class="language-powerquery"></code></pre>
+                  </div>
+                </div>
               </div>
-            </div>
-          </div>
-          <div class="toolbar toolbar-with-status">
-            <button type="button" id="import-function" class="btn btn-primary" disabled>Import</button>
-            <div class="toolbar-status">
-              <div id="import-error-banner" class="banner banner-inline banner-error hidden" role="alert" hidden>
-                <span class="banner-icon" data-icon="error" data-icon-class="banner-icon-svg" aria-hidden="true"></span>
-                <span class="banner-body"></span>
-                <button type="button" id="import-error-help" class="btn-link hidden" hidden>Help!</button>
+              <div class="toolbar toolbar-with-status">
+                <button type="button" id="import-function" class="btn btn-primary" disabled>Import</button>
+                <div class="toolbar-status">
+                  <div id="import-error-banner" class="banner banner-inline banner-error hidden" role="alert" hidden>
+                    <span class="banner-icon" data-icon="error" data-icon-class="banner-icon-svg" aria-hidden="true"></span>
+                    <span class="banner-body"></span>
+                    <button type="button" id="import-error-help" class="btn-link hidden" hidden>Help!</button>
+                  </div>
+                  <div id="import-warning-banner" class="banner banner-inline banner-warning hidden" role="status" hidden>
+                    <span class="banner-icon" data-icon="warning" data-icon-class="banner-icon-svg" aria-hidden="true"></span>
+                    <span class="banner-body"></span>
+                  </div>
+                  <button type="button" id="import-use-as-expression" class="btn hidden" hidden>Use as expression</button>
+                </div>
               </div>
-              <div id="import-warning-banner" class="banner banner-inline banner-warning hidden" role="status" hidden>
-                <span class="banner-icon" data-icon="warning" data-icon-class="banner-icon-svg" aria-hidden="true"></span>
-                <span class="banner-body"></span>
-              </div>
-              <button type="button" id="import-use-as-expression" class="btn hidden" hidden>Use as expression</button>
             </div>
           </div>
         </div>
@@ -264,9 +268,8 @@
       <div class="modal-panel">
         <div class="modal-header">
           <h2 id="import-confirm-dialog-title">Replace current form?</h2>
-          <button type="button" class="modal-close" aria-label="Close" data-dialog-close>
-            ×
-          </button>
+          <button type="button" class="modal-close" aria-label="Close" data-dialog-close
+            data-icon="clear" data-icon-class="modal-close-icon"></button>
         </div>
         <div class="modal-body">
           <p>Importing will replace the function name, expression, parameters, documentation, and examples currently in the form. This cannot be undone except by importing again or reloading a saved draft.</p>
@@ -287,9 +290,8 @@
       <div class="modal-panel">
         <div class="modal-header">
           <h2 id="reset-confirm-dialog-title">Reset everything?</h2>
-          <button type="button" class="modal-close" aria-label="Close" data-dialog-close>
-            ×
-          </button>
+          <button type="button" class="modal-close" aria-label="Close" data-dialog-close
+            data-icon="clear" data-icon-class="modal-close-icon"></button>
         </div>
         <div class="modal-body">
           <p>This action cannot be undone.</p>
@@ -317,9 +319,8 @@
       <div class="modal-panel">
         <div class="modal-header">
           <h2 id="about-dialog-title">What does this do?</h2>
-          <button type="button" class="modal-close" aria-label="Close" data-dialog-close>
-            ×
-          </button>
+          <button type="button" class="modal-close" aria-label="Close" data-dialog-close
+            data-icon="clear" data-icon-class="modal-close-icon"></button>
         </div>
         <div class="modal-body" id="about-dialog-body">
           <p>
